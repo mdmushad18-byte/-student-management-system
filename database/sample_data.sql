@@ -1,5 +1,12 @@
 USE student_management_db;
 
+INSERT INTO departments (department_name)
+VALUES
+('Computer Science and Information Technology'),
+('Computer Science and Engineering'),
+('Electrical Engineering'),
+('Mechanical Engineering');
+
 INSERT INTO students
 (roll_number, full_name, email, phone, semester, department_id)
 
