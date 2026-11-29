@@ -1,4 +1,4 @@
-# -student-management-system
+# student-management-system
 Student Management System using Java and MySQL
 Project Name: Student Management System
 
